@@ -1,7 +1,8 @@
 import Home from "../Pages/HomePage/Home";
 import { Route, Routes } from "react-router-dom";
 import Details from "../Pages/ProductDetails/Details";
-import Cart from "../Pages/cartItems/Cart";
+// import Cart from "../Pages/cartItems/Cart";
+import Cart from "../Pages/CartItems/Cart";
 import BrowseProducts from "../Pages/BrowseAllProducts/BrowseProducts";
 
 function Routers() {
