@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Footer from "./Components/Footer/Footer";
-import Navbar from "./components/navbar/Navbar";
+// import Navbar from "./components/navbar/Navbar";
+import Navbar from "./Components/Navbar/Navbar";
 import LoadingManager from "./Components/Pages/LoadingPage/LoadingPage";
 import Routers from "./Components/Routes/Routers";
 import WelcomePage from "./Components/Pages/WelcomePopUp/PopUp";
